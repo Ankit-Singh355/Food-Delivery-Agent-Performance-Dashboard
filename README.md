@@ -1,14 +1,21 @@
 # 🚚 Food Delivery Agent Performance Dashboard | Excel
 
-## 📊 Project Overview
-
-The Food Delivery Agent Performance Dashboard is an interactive Excel dashboard designed to analyze delivery agent performance, customer satisfaction, delivery timelines, order distribution, and customer feedback across multiple food delivery platforms.
-
-The dashboard provides a consolidated view of operational performance and helps compare service quality across Blinkit, JioMart, Swiggy Instamart, and Zepto.
+An interactive Excel dashboard for analyzing delivery agent performance, customer satisfaction, delivery time, order distribution, and customer feedback across multiple food delivery platforms.
 
 ## 📸 Dashboard Preview
 
-![Food Delivery Agent Performance Dashboard](Images/dashboard-preview.png)
+![Food Delivery Agent Performance Dashboard](Screenshot%202026-12-12%20144213.png)
+
+## 📊 Project Overview
+
+The Food Delivery Agent Performance Dashboard is developed using Microsoft Excel to monitor and analyze operational performance across four food delivery platforms:
+
+- Blinkit
+- JioMart
+- Swiggy Instamart
+- Zepto
+
+The dashboard provides a consolidated view of delivery performance, customer ratings, product distribution, and feedback analysis to support better operational decision-making.
 
 ## 🎯 Key Performance Indicators (KPIs)
 
@@ -21,35 +28,39 @@ The dashboard provides a consolidated view of operational performance and helps 
 
 ### 1. Price Range vs Average Delivery Time
 - Compares average delivery time across High, Low, and Medium price ranges.
-- Helps understand delivery timelines across different price segments.
+- Helps understand delivery time variations across price segments.
 
 ### 2. Order Types & Product Availability
-Analyzes product distribution across five categories:
+Visualizes product distribution across five categories:
+
 - Electronics
 - Essentials
 - Food
 - Grocery
 - Pharmacy
 
-### 3. Agent Customer Service Rating
-Compares customer service ratings across:
+### 3. Agent's Customer Service Rating
+Compares customer service ratings across four delivery platforms:
+
 - Blinkit
 - JioMart
 - Swiggy Instamart
 - Zepto
 
-### 4. Agent Average Rating
-- Platform-wise comparison of average agent ratings.
-- Helps evaluate delivery service performance.
+### 4. Agent's Average Rating
+- Compares average agent ratings across delivery platforms.
+- Helps evaluate service quality and agent performance.
 
 ### 5. Customer Feedback Analysis
-Analyzes customer feedback by delivery platform:
+Analyzes customer feedback across different platforms using three categories:
+
 - Positive
 - Neutral
 - Negative
 
 ### 6. Location-based Analysis
-Interactive location slicer covering:
+Includes an interactive location slicer to filter dashboard information across 10 cities:
+
 - Ahmedabad
 - Bangalore
 - Chennai
@@ -71,29 +82,40 @@ Interactive location slicer covering:
 - Data Visualization
 - Dashboard Design
 
-## 💡 Business Objectives
+## 💡 Business Insights & Objectives
 
-- Monitor delivery agent performance.
-- Compare customer satisfaction across delivery platforms.
-- Analyze average delivery time across price ranges.
-- Understand product availability and order distribution.
-- Evaluate customer feedback patterns.
-- Support operational performance monitoring.
+This dashboard helps analyze:
+
+- Overall customer satisfaction and average ratings.
+- Delivery time variations across price ranges.
+- Product category distribution.
+- Customer service performance across delivery platforms.
+- Positive, neutral, and negative customer feedback.
+- Location-based operational performance.
 
 ## 🚀 How to Use
 
 1. Download the Excel workbook from this repository.
-2. Open the workbook in Microsoft Excel.
+2. Open the workbook using Microsoft Excel.
 3. Navigate to the dashboard worksheet.
-4. Use the location slicer to explore different locations.
-5. Analyze charts and performance metrics.
+4. Use the location slicer to explore different cities.
+5. Analyze the charts and KPIs to understand delivery performance.
 
 **Note:** Microsoft Excel desktop is recommended for the best interactive experience.
 
+## 📂 Project Files
+
+| File | Description |
+|---|---|
+| `Fast Delivery Agent Reviews.xlsx` | Excel dashboard and analysis workbook |
+| `Screenshot 2026-12-12 144213.png` | Dashboard preview image |
+
 ## 🎯 Project Objective
 
-To develop an interactive Excel dashboard that helps visualize food delivery operations, evaluate agent performance, and understand customer satisfaction through data-driven reporting.
+To develop an interactive Excel dashboard that helps evaluate delivery agent performance, monitor customer satisfaction, analyze delivery operations, and generate meaningful business insights.
 
 ---
+
+
 
 
